@@ -1,0 +1,9 @@
+twig:
+    file_name_pattern: '*.twig'
+    globals:
+        # variable `cart` en todas las plantillas: una instancia de CartService
+        cart: '@App\Service\CartService'
+
+when@test:
+    twig:
+        strict_variables: true
